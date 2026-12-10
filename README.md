@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Ansuman 👋
 
-<!--
-**aroutray2005/aroutray2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech CSE Student | Aspiring Cybersecurity Engineer
 
-Here are some ideas to get you started:
+I'm a first-year Computer Science Engineering student passionate about programming, technology, and cybersecurity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 🎓 Pursuing B.Tech in Computer Science Engineering.
+- 🐍 Completed a beginner-level Python course.
+- 💻 Currently strengthening my programming fundamentals.
+- 🔐 Interested in Networking, Ethical Hacking & Cybersecurity.
+- 🌱 Learning and improving every day.
+
+## 🛠️ Currently Learning
+
+- Python Programming
+- C Programming
+- Computer Science Fundamentals
+
+## 🎯 My Goals
+
+- Build strong programming fundamentals.
+- Improve problem-solving skills.
+- Explore different cybersecurity domains.
+- Build practical projects.
+
+## 🤝 Connect With Me
+
+- GitHub: [aroutray2005](https://github.com/aroutray2005)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/ansuman-routray/)
+
+---
+
+<p align="center">
+  <i>Learning today, building for tomorrow. 🚀</i>
+</p>
